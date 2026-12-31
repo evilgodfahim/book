@@ -85243,5 +85243,21 @@ Between house-packing and…]]></description>
   <media:thumbnail url="https://static01.nyt.com/images/2026/12/30/books/30TBR-January-Books/30TBR-January-Books-mediumSquareAt3X.jpg"/>
   <media:content url="https://static01.nyt.com/images/2026/12/30/books/30TBR-January-Books/30TBR-January-Books-mediumSquareAt3X.jpg" medium="image"/>
 </item>
+<item>
+  <title><![CDATA[Books Our Editors Loved This Week]]></title>
+  <link>https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html</link>
+  <guid isPermaLink="false">https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html</guid>
+  <pubDate>Thu, 31 Dec 2026 20:00:06 +0000</pubDate>
+  <description><![CDATA[Reading recommendations from critics and editors at The New York Times.]]></description>
+</item>
+<item>
+  <title><![CDATA[Tell Us About Your January Reading Challenge]]></title>
+  <link>https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html</link>
+  <guid isPermaLink="false">https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html</guid>
+  <pubDate>Thu, 31 Dec 2026 19:31:21 +0000</pubDate>
+  <description><![CDATA[Did you read along with us this month? We want to know how it went.]]></description>
+  <media:thumbnail url="https://static01.nyt.com/images/2027/01/01/books/01TBR-JanuaryReading-SUBMISSIONS/01TBR-JanuaryReading-SUBMISSIONS-mediumSquareAt3X.jpg"/>
+  <media:content url="https://static01.nyt.com/images/2027/01/01/books/01TBR-JanuaryReading-SUBMISSIONS/01TBR-JanuaryReading-SUBMISSIONS-mediumSquareAt3X.jpg" medium="image"/>
+</item>
 </channel>
 </rss>
